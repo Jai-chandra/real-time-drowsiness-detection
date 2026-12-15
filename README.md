@@ -1,2 +1,1 @@
-# Drowsiness-Detection-
-It showcases how drowsiness can be detected through OpenCV and Python.
+Real-time driver drowsiness detection system using Python, OpenCV, dlib (EAR), and deep learning with instant fatigue alerts.
